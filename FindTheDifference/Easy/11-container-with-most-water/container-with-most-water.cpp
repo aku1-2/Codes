@@ -1,16 +1,19 @@
 class Solution {
 public:
     int maxArea(vector<int>& height) {
+        int n=height.size();
         int area=0;
-        int left=0 , right=height.size()-1;
         int maxarea=0;
-        while(left<right){
-            area = (right-left) * min(height[left],height[right]);
-            maxarea = max(maxarea,area);
-            if(height[left]<height[right])
-                left++;
-                else
-                right--;
+        int i=0,j=n-1;
+        while(i<j){
+            int width=j-i;
+            int h= min(height[i],height[j]);
+            area= h*width;
+            maxarea=max(maxarea,area);
+            if(height[i]<height[j])
+            i++;
+            else
+            j--;
         }
         return maxarea;
     }
