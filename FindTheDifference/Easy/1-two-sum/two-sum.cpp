@@ -9,7 +9,7 @@ public:
         }
         m[nums[i]]=i;
     }
-   return {};*/
+   return {};
    vector<int> ans;
     for(int i=0;i<nums.size();i++){
          int a = target- nums[i];
@@ -22,6 +22,15 @@ public:
                  }
              }
          }
+     return {};*/
+    unordered_map<int,int>mp;
+    for(int i=0;i<nums.size();i++){
+        int help=target-nums[i];
+        if(mp.count(help)) {
+            return {mp[help],i};
+        }
+        mp[nums[i]]=i;
+    }
      return {};
    }
 };
