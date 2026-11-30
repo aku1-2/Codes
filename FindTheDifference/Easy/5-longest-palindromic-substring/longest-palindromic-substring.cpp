@@ -16,9 +16,6 @@ public:
                 }
             
             }
-            
-        
-       
             for (int i = 0; i < n;i++) {
                 int left= i,right=i+1;
                 while(left >= 0 && right < n && s[left] == s[right]){
