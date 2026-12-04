@@ -22,13 +22,10 @@ public:
                 int c=y+dy[i];
                 if(r>=0 && r<n && c>=0 && c<n && vis[r][c]!=1){
                     int newdis=max(grid[r][c],d);
-                    pq.push({newdis,{r,c}});
-                    
+                    pq.push({newdis,{r,c}});        
                    
                 }
             }
-
-
         }
         return -1;
     }
