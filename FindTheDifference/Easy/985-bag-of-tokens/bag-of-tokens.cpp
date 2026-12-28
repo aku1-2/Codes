@@ -19,9 +19,10 @@ public:
                    score-=1;
                    j--;  
             }
-            else{
+            else {
                 break;
             }
+           
             maxscore=max(maxscore,score);
         }
         return maxscore;
